@@ -1,0 +1,18 @@
+# 강사 제공 파일
+solution.py
+art.py
+game_data.py
+task.md
+*.yaml
+maths.py
+my_module.py
+test_task.py
+Day 16-100/
+
+# 실행·편집기 파일
+__pycache__/
+*.pyc
+__init__.py
+.idea/
+.venv/
+.DS_Store
