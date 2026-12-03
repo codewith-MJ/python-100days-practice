@@ -8,6 +8,9 @@ maths.py
 my_module.py
 test_task.py
 Day 16-100/
+oop-coffee-machine-start/menu.py
+oop-coffee-machine-start/coffee_maker.py
+oop-coffee-machine-start/money_machine.py
 
 # 실행·편집기 파일
 __pycache__/
