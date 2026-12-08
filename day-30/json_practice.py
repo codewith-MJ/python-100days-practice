@@ -21,6 +21,3 @@ else:
      with open("data.json", "w") as data_file:
          # Saving updated data
          json.dump(data, data_file, indent=4)
-finally:
-    print(data)
-    print(type(data))
